@@ -1,0 +1,66 @@
+<!doctype html>
+<html lang="sv">
+<head>
+<meta charset="utf-8">
+<title>Rytmverkstan – bygg rytmer i 4/4 och 3/4, musik åk 7–9</title>
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="description" content="Rytmverkstan i musik åk 7–9: lyssna på en rytm och bygg den själv genom att sätta slag i takten. Puls, rytm, taktart, åttondelar och synkop.">
+<meta name="theme-color" content="#FBF7EF">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="apple-touch-icon.png">
+<link rel="manifest" href="site.webmanifest">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<div id="startskarm">
+  <div class="startinre">
+    <div id="startkotte" aria-hidden="true"></div>
+    <h1>Rytmverkstan</h1>
+    <p class="starttext">Lyssna på rytmen och bygg den själv: tryck på taktens slag så att dina slag stämmer med målet. Tryck <em>Lyssna</em> för att höra målet och <em>Min rytm</em> för att höra din egen. Nivå 1 är fjärdedelar i 4/4, nivå 2 åttondelar i 4/4 och nivå 3 synkoper i 3/4. Rätt rytm ger en stjärna, fel kostar inget – efter två försök visas rätt slag.</p>
+    <button id="spela" class="play" type="button">Spela</button>
+    <p class="starttext liten">Åk 7–9, musik. En runda tar ungefär fem minuter. Fungerar med ljudet avstängt – uppgiften står också skriven.</p>
+    <div class="larare">
+      <h2>För dig som är vuxen</h2>
+      <p><strong>Lgr22, musik åk 7–9:</strong> ”Musikaliska byggstenar: puls, rytm, tempo, taktarter, klang, tonhöjd, dynamik, fraser, perioder, musikalisk form, ackord, ackompanjemangsmodeller och basgångar.” (MU.7-9.2.4)</p>
+      <p>Appen tränar puls och rytm i två taktarter. Eleven hör en rytm och bygger den genom att sätta slag på taktens åttondelar, och hör sedan sin egen rytm med metronomliknande klick. Nivå 1 håller sig till fjärdedelar i 4/4, nivå 2 inför åttondelarna (1-och, 2-och …) och nivå 3 byter taktart till 3/4 och använder synkop – slag mellan de vanliga slagen. Varje uppgift finns både som ljud och som text, så den går att lösa även om iPaden är mutad.</p>
+      <p>Klickljudet skapas i webbläsaren med WebAudio (ingen ljudfil), rösten är förinspelad mp3, och allt ritas i kod. Inga konton, ingen reklam, inga länkar ut, inga uppgifter om barn. Kunskapskravet är citerat ordagrant ur Skolverket, Lgr22.</p>
+    </div>
+  </div>
+</div>
+
+<header id="hud" hidden>
+  <button id="nivaKnapp" type="button" aria-label="Byt nivå">Nivå 1</button>
+  <span class="stjarna" aria-hidden="true">★</span><span id="stjarnText" aria-label="stjärnor i denna nivå">0</span>
+  <span id="prickar" aria-hidden="true"></span>
+  <button id="ljud" type="button" aria-label="Stäng av ljudet" aria-pressed="true">🔊</button>
+</header>
+
+<main id="spel" hidden>
+  <p id="fragText" aria-live="polite"></p>
+  <div id="taktrad"><span id="taktText"></span><span id="pulsText"></span></div>
+  <div id="taktplan" role="group" aria-label="Taktens slag"></div>
+  <p id="svarText" aria-live="polite"></p>
+  <div id="knapprad">
+    <button id="lyssnaMal" class="verktyg" type="button">Lyssna</button>
+    <button id="lyssnaMin" class="verktyg" type="button">Min rytm</button>
+    <button id="kolla" class="kolla" type="button">Kolla</button>
+  </div>
+  <div id="nastarad"><button id="nasta" type="button" hidden>Nästa</button></div>
+</main>
+
+<div id="ruta" hidden>
+  <div class="ruteinre">
+    <div id="rutaKotte" aria-hidden="true"></div>
+    <p id="rutaText"></p>
+    <div id="rutaSiffra"></div>
+    <button id="rutaKnapp" type="button" aria-label="Nästa nivå">▶</button>
+  </div>
+</div>
+
+<script src="data.js"></script>
+<script src="ljud/lines.js"></script>
+<script src="ljud/rosten.js"></script>
+<script src="app.js"></script>
+<script src="https://www.skolappar.org/kotten.js" defer></script>
+</body>
+</html>

@@ -1,0 +1,16 @@
+{
+  "name": "Rytmverkstan – musik åk 7–9",
+  "short_name": "Rytmverkstan",
+  "description": "Lyssna på en rytm och bygg den själv: puls, åttondelar och synkoper i 4/4 och 3/4.",
+  "lang": "sv",
+  "start_url": "./",
+  "display": "standalone",
+  "orientation": "any",
+  "background_color": "#FBF7EF",
+  "theme_color": "#2E5E8C",
+  "icons": [
+    { "src": "icon-192.png", "sizes": "192x192", "type": "image/png" },
+    { "src": "icon-512.png", "sizes": "512x512", "type": "image/png" },
+    { "src": "icon-maskable-512.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable" }
+  ]
+}
