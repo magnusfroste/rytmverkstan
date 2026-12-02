@@ -2,6 +2,8 @@
 <html lang="sv">
 <head>
 <meta charset="utf-8">
+<meta name="skolappar:version" content="2">
+<meta name="skolappar:updated" content="2026-12-02">
 <title>Rytmverkstan – bygg rytmer i 4/4 och 3/4, musik åk 7–9</title>
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <meta name="description" content="Rytmverkstan i musik åk 7–9: lyssna på en rytm och bygg den själv genom att sätta slag i takten. Puls, rytm, taktart, åttondelar och synkop.">
@@ -14,7 +16,6 @@
 <body>
 <div id="startskarm">
   <div class="startinre">
-    <div id="startkotte" aria-hidden="true"></div>
     <h1>Rytmverkstan</h1>
     <p class="starttext">Lyssna på rytmen och bygg den själv: tryck på taktens slag så att dina slag stämmer med målet. Tryck <em>Lyssna</em> för att höra målet och <em>Min rytm</em> för att höra din egen. Nivå 1 är fjärdedelar i 4/4, nivå 2 åttondelar i 4/4 och nivå 3 synkoper i 3/4. Rätt rytm ger en stjärna, fel kostar inget – efter två försök visas rätt slag.</p>
     <button id="spela" class="play" type="button">Spela</button>
@@ -25,6 +26,7 @@
       <p>Appen tränar puls och rytm i två taktarter. Eleven hör en rytm och bygger den genom att sätta slag på taktens åttondelar, och hör sedan sin egen rytm med metronomliknande klick. Nivå 1 håller sig till fjärdedelar i 4/4, nivå 2 inför åttondelarna (1-och, 2-och …) och nivå 3 byter taktart till 3/4 och använder synkop – slag mellan de vanliga slagen. Varje uppgift finns både som ljud och som text, så den går att lösa även om iPaden är mutad.</p>
       <p>Klickljudet skapas i webbläsaren med WebAudio (ingen ljudfil), rösten är förinspelad mp3, och allt ritas i kod. Inga konton, ingen reklam, inga länkar ut, inga uppgifter om barn. Kunskapskravet är citerat ordagrant ur Skolverket, Lgr22.</p>
     </div>
+    <p class="version">Version 2 · uppdaterad 2026-12-02</p>
   </div>
 </div>
 
@@ -50,7 +52,6 @@
 
 <div id="ruta" hidden>
   <div class="ruteinre">
-    <div id="rutaKotte" aria-hidden="true"></div>
     <p id="rutaText"></p>
     <div id="rutaSiffra"></div>
     <button id="rutaKnapp" type="button" aria-label="Nästa nivå">▶</button>
