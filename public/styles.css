@@ -45,11 +45,11 @@ h1{font-size:2rem;margin:.2rem 0 .4rem;letter-spacing:.5px}
 #fragText{font-size:1.22rem;line-height:1.4;margin:2px 0 0;font-weight:600;max-width:980px}
 #taktrad{display:flex;align-items:baseline;gap:14px;color:var(--damp);font-size:.98rem}
 #taktText{font-weight:700;color:var(--accent);font-size:1.05rem}
-#taktplan{flex:1 1 auto;display:grid;grid-auto-flow:column;grid-auto-columns:1fr;gap:10px;
-  align-items:stretch;min-height:0;max-height:420px;padding:14px 14px 8px;background:#fff;
+#taktplan{flex:0 1 auto;display:grid;grid-auto-flow:column;grid-auto-columns:1fr;gap:10px;
+  align-items:center;min-height:0;max-height:320px;padding:14px 14px 8px;background:#fff;
   border:2px solid var(--kant);border-radius:18px}
 .slot{position:relative;display:flex;flex-direction:column;align-items:center;justify-content:flex-end;
-  gap:6px;min-width:44px;min-height:96px;padding:8px 2px 10px;background:var(--accentljus);
+  gap:6px;min-width:44px;height:260px;padding:8px 2px 10px;background:var(--accentljus);
   border:2px solid #CBD8E6;border-radius:14px}
 .slot .strack{flex:1 1 auto;width:100%;display:grid;place-items:center}
 .slot .prick{width:58%;max-width:76px;aspect-ratio:1;border-radius:50%;background:#fff;border:3px solid #C3D2E1;transition:transform .08s}
@@ -95,7 +95,7 @@ h1{font-size:2rem;margin:.2rem 0 .4rem;letter-spacing:.5px}
   #spel{padding-left:12px;padding-right:12px}
   #fragText{font-size:1.05rem}
   #taktplan{grid-auto-flow:row;grid-template-columns:repeat(4,1fr);gap:8px;padding:10px;max-height:none}
-  .slot{min-height:84px}
+  .slot{height:auto;min-height:84px}
   .slot .namn{font-size:.85rem}
   #knapprad{gap:8px}
   .verktyg{min-width:0;flex:1 1 40%;padding:10px 12px}
@@ -104,6 +104,6 @@ h1{font-size:2rem;margin:.2rem 0 .4rem;letter-spacing:.5px}
 @media (max-height:700px){
   #fragText{font-size:1.05rem}
   #taktplan{padding:8px;gap:8px}
-  .slot{min-height:74px}
+  .slot{height:auto;min-height:74px}
   .slot .prick{max-width:58px}
 }
